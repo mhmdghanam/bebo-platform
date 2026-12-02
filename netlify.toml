@@ -1,0 +1,11 @@
+[build]
+  command = "python3 build.py && python3 tools/assemble.py"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+  PYTHON_VERSION = "3.11"
+
+[functions]
+  node_bundler = "esbuild"
